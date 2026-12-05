@@ -1,0 +1,8 @@
+# What the program needs to run (exact versions, so every installer build uses the same libraries).
+# Same versions as LC_viewer. Update deliberately: change a version here, run the tests (pytest), then build.
+PyQt6==6.11.0
+numpy==2.5.4
+scipy==1.18.1
+matplotlib==3.11.2
+pillow==13.0.0
+openpyxl==3.1.5
